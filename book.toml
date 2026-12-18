@@ -1,0 +1,12 @@
+[book]
+authors = ["Perhaps Purloined team"]
+language = "en"
+src = "src"
+title = "Perhaps Purloined Visual Style Guide"
+
+[build]
+build-dir = "book"
+
+[output.html]
+additional-css = ["theme/continued-fractions.css"]
+additional-js = ["theme/katex.js", "theme/continued-fractions.js"]
