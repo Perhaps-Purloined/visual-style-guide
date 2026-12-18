@@ -61,7 +61,7 @@ You can also use mathematical sequences for step patterns, such as...
 
 <center>
 <img
-    src="https://raw.githubusercontent.com/Perhaps-Purloined/visual-style-guide/refs/heads/main/theme/geoms-progression.png"
+    src="https://raw.githubusercontent.com/Perhaps-Purloined/visual-style-guide/refs/heads/main/theme/geom-progression.png"
     width="504"
     height="88"
     style="image-rendering: pixelated;"
