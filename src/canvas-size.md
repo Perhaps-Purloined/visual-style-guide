@@ -1,12 +1,12 @@
 # Canvas size
 
-Before any pixel art images are created, it is important to define the canvas size. The canvas size determines the resolution and aspect ratio of the game's visuals, which in turn affects the overall visual style and clarity of the pixel art.
+Before any pixel art images are created, it is important to define the **canvas size**. The canvas size determines the **resolution** (how much *space* you have for pixels) and **aspect ratio** of the game's visuals, which in turn affects the overall visual style and clarity of the pixel art.
 
-When displaying "Perhaps Purloined", there are two important resolutions to consider: the native resolution of the game's canvas and the resolution at which it is displayed on the player's screen, "game world resolution".
+When displaying "Perhaps Purloined", there are two important resolutions to consider: the **native resolution** of the game's canvas and the resolution at which it is displayed on the player's screen, **"game world resolution"**.
 
 ## Game World Resolution
 
-The "game world resolution" in Perhaps Purloined is 1280x720 pixels (16:9 aspect ratio).
+The "game world resolution" in Perhaps Purloined is **1280x720** pixels (16:9 aspect ratio).
 
 <center>
 <img src="https://www.bluecinetech.co.uk/wp-content/uploads/2023/08/1280x720.jpg" alt="1280x720 resolution">
@@ -14,7 +14,7 @@ The "game world resolution" in Perhaps Purloined is 1280x720 pixels (16:9 aspect
 
 ## Character Sprite Canvas Size
 
-Currently, the canvas size for character sprites is set to 48x48 pixels. However, this is likely too small for the desired level of details.
+Currently, the canvas size for character sprites is set to **48x48** pixels. However, this is likely too small for the desired level of details.
 
 **Will you help determine the appropriate canvas size for character sprites?**
 
@@ -22,13 +22,13 @@ Currently, the canvas size for character sprites is set to 48x48 pixels. However
 
 ### Inventory Grid Sizes
 
-The game uses an inventory grid to display items, and each item has its own shape and size within the inventory grid.
+The game uses an inventory grid to display items, and each item has its own *shape* and *size* within the inventory grid.
 
-In order to keep the level of detail consistent and visually appealing, each cell in the inventory grid gets 32x32 pixels.
+In order to keep the level of detail consistent and visually appealing, each cell in the inventory grid gets **32x32** pixels.
 
 When choosing the canvas size for individual items, it is first important to consider the size of the item within the inventory grid.
 
-Here are some examples of inventory grid sizes for different types of items:
+Here are some examples of *inventory grid sizes* for different types of items:
 
 - Small items (1x1 cell): strawberry, redcurrant, blackcurrant, whitecurrant, cherry, cherry tomato.
 - Medium items (2x2 cells): potato, apple.
