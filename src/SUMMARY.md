@@ -12,5 +12,5 @@
     - [Jaggies](linework/jaggies.md)
     - [Outline](linework/outline.md)
     - [Anti-aliasing](linework/anti-aliasing.md)
-  - [Palette](palette.md)
+  - [Color Palette](palette.md)
   - [Pixel clusters](pixel-clusters.md)
