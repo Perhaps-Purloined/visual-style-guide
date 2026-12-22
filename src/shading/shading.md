@@ -49,6 +49,19 @@ Describes where shading is positioned relative to an object's geometry.
 - **Curvature-based:** Distributes shading according to changes in surface curvature.
 - **Silhouette-based:** Emphasizes the outer contour of an object through tonal variation.
 
+### 5. Surface Texture
+
+Describes local variations in surface appearance, including patterns, irregularities, and material-specific details.
+
+- **Uniform:** Maintains a consistent appearance without noticeable local variations.
+- **Grainy:** Contains numerous small-scale irregularities distributed across the surface.
+- **Speckled:** Contains isolated spots or small contrasting regions.
+- **Noisy:** Contains irregular, seemingly random variations in color or brightness.
+- **Patterned:** Contains recognizable repeating structures or motifs.
+- **Striated:** Contains elongated marks or variations following a particular direction.
+- **Rough:** Uses irregular surface details and tonal variations to suggest physical unevenness.
+- **Smooth:** Minimizes local variations to suggest an even, polished surface.
+
 ### Combining Dimensions
 
 These dimensions are independent rather than mutually exclusive. A shading style can be described by combining characteristics from several dimensions.
