@@ -14,4 +14,4 @@
     - [Anti-aliasing](linework/anti-aliasing.md)
   - [Color Palette](palette.md)
   - [Pixel clusters](pixel-clusters.md)
-  - [Shading](shading.md)
+  - [Shading](shading/shading.md)
