@@ -1,4 +1,4 @@
-# Pixel Cludters
+# Pixel Clusters
 
 > Pixel clusters are groups of pixels that are visually acting as one whole.
 
@@ -33,8 +33,14 @@ When the canvas size is small, orphan pixels can be necessary in order to displa
 
 #### Scattered details
 
-Scattered details like stars or sand require deliberate placement/distribution of individual emenets so as to avoid incidental clusters with distinct density.
+Scattered details like stars or sand require deliberate placement/distribution of individual pixels so as to avoid incidental clusters with distinct density.
 
 #### Roughness of surface
 
 This will be covered in the section about the shadowing and tinting.
+
+## Dithering
+
+Dithering is a technique where the arrangement of typically two colors creates an illusion of creating in-between colors.
+
+![dithering](https://www.reddit.com/r/PixelArt/comments/c4krcr/dithering_tutorial_for_beginners/#lightbox)
