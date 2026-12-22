@@ -5,7 +5,7 @@ Before any pixel art images are created, it is important to define the **canvas 
 The canvas size determines the 
 
 * **resolution** (how much *space* you have for pixels) and
-* **aspect ratio** of the game's visuals ("width to height ratio),
+* **aspect ratio** of the game's visuals (width to height ratio),
 
 which in turn affect the overall visual style and clarity of the pixel art.
 
