@@ -1,6 +1,13 @@
 # Canvas size
 
-Before any pixel art images are created, it is important to define the **canvas size**. The canvas size determines the **resolution** (how much *space* you have for pixels) and **aspect ratio** of the game's visuals, which in turn affects the overall visual style and clarity of the pixel art.
+Before any pixel art images are created, it is important to define the **canvas size**.
+
+The canvas size determines the 
+
+* **resolution** (how much *space* you have for pixels) and
+* **aspect ratio** of the game's visuals ("width to height ratio),
+
+which in turn affect the overall visual style and clarity of the pixel art.
 
 When displaying "Perhaps Purloined", there are two important resolutions to consider: the **native resolution** of the game's canvas and the resolution at which it is displayed on the player's screen, **"game world resolution"**.
 
