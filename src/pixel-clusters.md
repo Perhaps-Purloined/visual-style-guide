@@ -44,3 +44,5 @@ This will be covered in the section about the shadowing and tinting.
 Dithering is a technique where the arrangement of typically two colors creates an illusion of creating in-between colors.
 
 ![dithering](https://resprite.fengeon.com/res/doc-imgs/dither-patterns.png)
+
+Given the low canvas sizes, it's recommended to avoid the dithering.
