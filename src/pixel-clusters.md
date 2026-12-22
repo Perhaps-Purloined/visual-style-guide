@@ -43,4 +43,4 @@ This will be covered in the section about the shadowing and tinting.
 
 Dithering is a technique where the arrangement of typically two colors creates an illusion of creating in-between colors.
 
-![dithering](https://www.reddit.com/r/PixelArt/comments/c4krcr/dithering_tutorial_for_beginners/#lightbox)
+![dithering](https://resprite.fengeon.com/res/doc-imgs/dither-patterns.png)
